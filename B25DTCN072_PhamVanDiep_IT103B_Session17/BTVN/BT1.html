@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Chuẩn bị Tết Nguyên Đán</title>
+    <style>
+      body {
+        font-family: Arial, Helvetica, sans-serif;
+        background: #fffaf0;
+        margin: 0;
+        padding: 20px;
+        color: #333;
+      }
+      .container {
+        max-width: 600px;
+        margin: 0 auto;
+      }
+      h1 {
+        text-align: center;
+        color: #c41e3a;
+        background: #ffcccc;
+        padding: 15px;
+        border-radius: 12px;
+        margin-bottom: 10px;
+      }
+      .subtitle {
+        text-align: center;
+        color: #666;
+        margin-bottom: 30px;
+      }
+      .todo-list {
+        list-style: none;
+        padding: 0;
+      }
+      .todo-item {
+        background: white;
+        border: 1px solid #ffb347;
+        border-left: 6px solid #ff8c00;
+        margin-bottom: 12px;
+        padding: 16px 20px;
+        border-radius: 8px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        box-shadow: 0 2px 5px rgba(0, 0, 0, 0.08);
+      }
+      .todo-item::before {
+        content: "🍃";
+        font-size: 1.4em;
+        margin-right: 12px;
+      }
+      .status {
+        color: #d32f2f;
+        font-weight: bold;
+        font-size: 0.95em;
+      }
+      .note {
+        text-align: center;
+        margin-top: 30px;
+        color: #666;
+        font-size: 0.9em;
+        font-style: italic;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <h1>Chuẩn bị Tết Nguyên Đán</h1>
+      <p class="subtitle">Danh sách việc cần làm</p>
+
+      <ul class="todo-list" id="todoList"></ul>
+
+      <div class="note" id="note">Đang tải danh sách...</div>
+    </div>
+
+    <script src="BT1.js"></script>
+  </body>
+</html>

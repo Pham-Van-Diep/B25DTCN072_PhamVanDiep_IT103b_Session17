@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Công việc chuẩn bị Tết</title>
+    <style>
+      body {
+        font-family:
+          system-ui,
+          -apple-system,
+          sans-serif;
+        background: #f9f9f9;
+        margin: 0;
+        padding: 20px;
+        color: #333;
+      }
+
+      .container {
+        max-width: 600px;
+        margin: 0 auto;
+      }
+
+      h1 {
+        background: #d32f2f;
+        color: white;
+        padding: 20px;
+        margin: 0;
+        border-radius: 8px 8px 0 0;
+        text-align: center;
+        font-size: 1.6rem;
+      }
+
+      .subtitle {
+        background: #d32f2f;
+        color: white;
+        padding: 0 20px 15px;
+        margin: 0;
+        text-align: center;
+        font-size: 0.95rem;
+        opacity: 0.9;
+      }
+
+      .add-section {
+        background: #fffde7;
+        padding: 16px 20px;
+        display: flex;
+        gap: 10px;
+        border-bottom: 1px solid #eee;
+      }
+
+      #newTaskInput {
+        flex: 1;
+        padding: 12px 16px;
+        border: 1px solid #ff9800;
+        border-radius: 6px;
+        font-size: 1rem;
+        outline: none;
+      }
+
+      #newTaskInput:focus {
+        border-color: #f57c00;
+        box-shadow: 0 0 0 2px rgba(245, 124, 0, 0.2);
+      }
+
+      #addBtn {
+        padding: 0 20px;
+        background: #ff9800;
+        color: white;
+        border: none;
+        border-radius: 6px;
+        font-size: 1rem;
+        cursor: pointer;
+        transition: background 0.2s;
+      }
+
+      #addBtn:hover {
+        background: #f57c00;
+      }
+
+      .list {
+        background: white;
+        border-radius: 0 0 8px 8px;
+        overflow: hidden;
+        box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+      }
+
+      .item {
+        padding: 16px 20px;
+        border-bottom: 1px solid #eee;
+        cursor: pointer;
+        user-select: none;
+        display: flex;
+        align-items: center;
+        gap: 12px;
+        transition: all 0.2s;
+      }
+
+      .item:last-child {
+        border-bottom: none;
+      }
+
+      .item:hover {
+        background: #f5f5f5;
+      }
+
+      .checkbox {
+        width: 24px;
+        height: 24px;
+        border: 2px solid #ff9800;
+        border-radius: 50%;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        flex-shrink: 0;
+        font-size: 16px;
+        color: white;
+        background: white;
+        transition: all 0.2s;
+      }
+
+      .item.done .checkbox {
+        background: #4caf50;
+        border-color: #4caf50;
+      }
+
+      .task-text {
+        flex: 1;
+        font-size: 1.05rem;
+      }
+
+      .item.done .task-text {
+        text-decoration: line-through;
+        color: #888;
+        opacity: 0.85;
+      }
+
+      .info {
+        text-align: center;
+        margin-top: 20px;
+        color: #777;
+        font-size: 0.85rem;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <h1>Công việc chuẩn bị Tết</h1>
+      <div class="subtitle">Thêm công việc mới & đánh dấu hoàn thành</div>
+
+      <div class="add-section">
+        <input
+          type="text"
+          id="newTaskInput"
+          placeholder="Nhập công việc mới..."
+        />
+        <button id="addBtn">Thêm</button>
+      </div>
+
+      <div class="list" id="todoList"></div>
+    </div>
+
+    <script src="BT3.js"></script>
+  </body>
+</html>
